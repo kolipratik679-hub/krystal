@@ -16,7 +16,11 @@
             </div>
             <p class="login-subtitle">Attendance Management System</p>
 
-            <form action="dashboard.html" method="GET">
+            <div id="login-error" style="display: none; background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 1rem; font-size: 0.85rem; text-align: center;">
+                <i class="fa-solid fa-circle-exclamation"></i> <span id="login-error-text"></span>
+            </div>
+
+            <form id="login-form" action="#" method="POST">
                 <div class="form-group">
                     <label for="username" class="form-label">Username</label>
                     <div style="position: relative;">
